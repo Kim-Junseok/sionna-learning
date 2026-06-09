@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+docs/
+doc/
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Large generated artifacts
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
